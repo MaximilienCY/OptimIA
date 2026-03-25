@@ -1,0 +1,12 @@
+[project]
+name = "optimia"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=2.3.3",
+    "plotly>=6.6.0",
+    "scipy>=1.17.1",
+    "streamlit>=1.55.0",
+]
